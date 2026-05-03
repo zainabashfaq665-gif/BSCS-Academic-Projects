@@ -1,0 +1,4 @@
+0,KHI,Karachi International,Karachi,Pakistan,1
+1,LHE,Lahore International,Lahore,Pakistan,1
+2,ISB,Islamabad International,Islamabad,Pakistan,1
+3,SKD,Skardu,Skardu,Pakistan,0
